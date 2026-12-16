@@ -52,7 +52,7 @@
         "description": "A free, open source launcher for Mac that takes Spotlight’s place: apps, files, clipboard history, window management, snippets, math and currency, from one hotkey.",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "macOS 15 or later",
-        "softwareVersion": "0.16",
+        "softwareVersion": "0.17",
         "downloadUrl": "https://github.com/robsonpbr/copperlight/releases/latest/download/Copperlight.zip",
         "fileSize": "11 MB",
         "license": "https://www.gnu.org/licenses/gpl-3.0.html",
@@ -127,7 +127,7 @@
             "name": "Is it safe to open?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every line of Copperlight is on GitHub, where you can read it or build it yourself. The first time you open it, macOS asks you to confirm it once: the download section shows how."
+              "text": "Every line of Copperlight is on GitHub, where you can read it or build it yourself. Every release is signed and notarized by Apple, so macOS opens it right away."
             }
           }
         ]
@@ -197,7 +197,7 @@
         </a>
         <a class="btn btn--ghost" href="https://github.com/robsonpbr/copperlight">View on GitHub</a>
       </div>
-      <p class="meta">macOS 15 or later · Apple silicon and Intel · <a href="#download">The first launch takes one extra click</a></p>
+      <p class="meta">macOS 15 or later · Apple silicon and Intel · <a href="#download">Signed and notarized by Apple</a></p>
 
       <div class="demo" data-demo>
         <div class="chips" data-demo-chips role="group" aria-label="Examples">
@@ -677,7 +677,7 @@ text = <span class="t-s">"Hi {query}, thanks for the note."</span></pre>
         </details>
         <details class="faq__item">
           <summary>Is it safe to open?</summary>
-          <p>Every line of Copperlight is on GitHub, where you can read it or build it yourself. The first time you open it, macOS asks you to confirm it once: the download section shows how.</p>
+          <p>Every line of Copperlight is on GitHub, where you can read it or build it yourself. Every release is signed and notarized by Apple, so macOS opens it right away.</p>
         </details>
       </div>
       <p class="faq__more"><a href="/spotlight-alternative/">How Copperlight compares with Spotlight and other launchers</a></p>
@@ -687,23 +687,20 @@ text = <span class="t-s">"Hi {query}, thanks for the note."</span></pre>
   <section class="section download glow" id="download" aria-labelledby="download-title">
     <div class="container reveal">
       <h2 id="download-title">Up and running in a minute.</h2>
-      <p class="section-lead">The first time you open Copperlight, macOS asks you to confirm it. One extra click, only once.</p>
+      <p class="section-lead">Signed and notarized by Apple. Unzip, move it to Applications and press <span class="keys"><kbd>⌥</kbd><kbd>Space</kbd></span>.</p>
       <ol class="steps">
-        <li><span class="steps__n">01</span><strong>Download</strong><span>Unzip it and drag Copperlight into your Applications folder.</span></li>
-        <li><span class="steps__n">02</span><strong>Open it</strong><span>macOS stops it the first time. Click Done.</span></li>
-        <li>
-          <span class="steps__n">03</span><strong>Open Anyway</strong><span>In System Settings → Privacy &amp; Security, scroll down and click Open Anyway.</span>
-          <span class="blocked" aria-hidden="true"><span>“Copperlight” was blocked to protect your Mac.</span><span class="blocked__btn">Open Anyway</span></span>
-        </li>
+        <li><span class="steps__n">01</span><strong>Download</strong><span>Unzip Copperlight.zip and drag Copperlight into your Applications folder.</span></li>
+        <li><span class="steps__n">02</span><strong>Open it</strong><span>Signed and notarized by Apple, so it opens right away.</span></li>
+        <li><span class="steps__n">03</span><strong>Press ⌥Space</strong><span>Pick your hotkey and permissions in the welcome window, then start typing.</span></li>
       </ol>
       <div class="download__cta">
         <a class="btn btn--primary" href="https://github.com/robsonpbr/copperlight/releases/latest/download/Copperlight.zip">
           <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10"/></svg>
-          Download Copperlight 0.16
+          Download Copperlight 0.17
         </a>
         <p class="meta">macOS 15 or later · Apple silicon and Intel · 11 MB</p>
       </div>
-      <p class="download__alt">Prefer Terminal? <span class="mono">xattr -dr com.apple.quarantine /Applications/Copperlight.app</span> skips step 3. Or build it yourself: the <a href="https://github.com/robsonpbr/copperlight#readme">README</a> has the commands.</p>
+      <p class="download__alt">Prefer to build it yourself? The <a href="https://github.com/robsonpbr/copperlight#readme">README</a> has the commands.</p>
 
       <aside class="cmdspace" data-cmd-space aria-labelledby="cmdspace-title">
         <h3 id="cmdspace-title">Want it on ⌘Space?</h3>

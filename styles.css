@@ -473,13 +473,7 @@ kbd {
 .steps li { position: relative; display: flex; flex-direction: column; padding: 24px 24px 26px; border-radius: 18px; background: rgba(21, 18, 16, 0.85); border: 1px solid var(--line); }
 .steps__n { font: 500 12px/1 var(--mono); color: var(--copper-light); letter-spacing: 0.04em; }
 .steps strong { margin-top: 16px; font-weight: 500; font-size: 18px; letter-spacing: -0.015em; }
-.steps li > span:not(.steps__n):not(.blocked) { margin-top: 8px; font-size: 15px; line-height: 1.5; color: var(--text-2); }
-.blocked {
-  margin-top: 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px;
-  padding: 10px 10px 10px 14px; border-radius: 10px; font-size: 12.5px; line-height: 1.35; color: #CFC5BB;
-  background: #1D1917; border: 1px solid rgba(255, 236, 218, 0.08);
-}
-.blocked__btn { flex: none; padding: 5px 10px; border-radius: 7px; font-size: 12px; color: var(--text); background: rgba(255, 236, 218, 0.12); box-shadow: 0 0 0 1.5px rgba(240, 160, 100, 0.6); }
+.steps li > span:not(.steps__n) { margin-top: 8px; font-size: 15px; line-height: 1.5; color: var(--text-2); }
 .download__cta { margin-top: 48px; display: grid; justify-items: center; }
 .download__alt { margin: 28px auto 0; max-width: 44em; font-size: 14px; line-height: 1.6; color: var(--text-2); }
 .download__alt .mono { color: #D8CEC4; overflow-wrap: anywhere; }
